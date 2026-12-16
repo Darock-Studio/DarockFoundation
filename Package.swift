@@ -15,7 +15,7 @@ let package = Package(
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
-        .binaryTarget(name: "DarockFoundation", url: "https://github.com/darock-studio/darockfoundation/releases/download/1.0.5/DarockFoundation.xcframework.zip", checksum: "68ad430ae78360122f03e811d755fa8beae4df25fc53e533704f2e2ded7a003f"),
+        .binaryTarget(name: "DarockFoundation", url: "https://github.com/darock-studio/darockfoundation/releases/download/1.0.6/DarockFoundation.xcframework.zip", checksum: "b0681cf03066f1c9a15b5e5fb5e003e6b924f36f35eaedf879362be5ea24254f"),
         .target(name: "_DarockFoundationDependenciesWrapper", dependencies: [
             .product(name: "Alamofire", package: "Alamofire"),
             "SwiftyJSON"
